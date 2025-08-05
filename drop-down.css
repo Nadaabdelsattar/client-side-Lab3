@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+ul {
+    list-style: none;
+    width: 100%;
+    background-color: rgb(49, 44, 44);
+    border: 2px solid rgb(152, 17, 17);
+}
+
+
+li {
+    padding: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px
+   
+}
+
+li:hover {
+    background-color: rgb(152, 17, 17);
+}

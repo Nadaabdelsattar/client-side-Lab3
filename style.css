@@ -1,0 +1,56 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+
+nav {
+    background-color: black;
+    position: sticky;
+    top: 0;
+    width: 100%; 
+}
+
+/* fixed --> still fixed on the top of the page
+    sticky --> when the scroll down return to fixed if we stick it on the top for example*/
+
+
+
+li {
+    list-style: none;
+    display: inline-block;
+
+    
+    /*to have block element properties but displayed side by side like inline elements*/
+}
+
+/* inline -->> can't set width and height on the element and displayed side by side
+    block -->> can set width, height, padding and margin to the element but displayed vertical
+    inline-block -->> can set width, height, padding and margin to the element but displayed side by side or horizontale */
+
+
+a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 20px 15px;
+    
+    
+}
+
+
+a:hover {
+    background-color: green;
+}
+
+
+p {
+    font-size: 30px;
+    padding: 50px 20px;
+    
+    
+}
